@@ -15,7 +15,7 @@ Keep in mind that our team doesn't have a Estimated time to deliver any of the r
 ### Version 0.7.*
 - Whole Site Generation
 
-### Premium Add-ons
+## Premium Add-ons
 - WooCommerce
 - The Events Calendar
 - MailPoet
