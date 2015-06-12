@@ -20,3 +20,5 @@ Keep in mind that our team doesn't have a Estimated time to deliver any of the r
 - The Events Calendar
 - MailPoet
 - GravityForms
+- BuddyPress
+- Random Demo
