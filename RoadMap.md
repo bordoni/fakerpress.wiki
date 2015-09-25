@@ -1,7 +1,7 @@
 Keep in mind that our team doesn't have a Estimated time to deliver any of the releases but we have a roadmap of what we intend to do.
 
 ### Version 0.4.*
-- AJAXify generators
+- ~~AJAXify generators~~
 - Attachments Module
 - Better HTML control
 
