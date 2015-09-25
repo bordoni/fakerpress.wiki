@@ -1,5 +1,3 @@
-# FakerPress
-
 ![Banner](https://raw.githubusercontent.com/bordoni/fakerpress/master/assets/banner-1544x500.png)
 FakerPress is a clean way to generate fake and dummy content to your WordPress, great for developers who need testing
 
