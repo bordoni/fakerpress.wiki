@@ -2,7 +2,7 @@ Keep in mind that our team doesn't have a Estimated time to deliver any of the r
 
 ### Version 0.4.*
 - ~~AJAXify generators~~
-- Attachments Module
+- ~~Attachments Module~~
 - Better HTML control
 
 ### Version 0.5.*
@@ -11,14 +11,3 @@ Keep in mind that our team doesn't have a Estimated time to deliver any of the r
 
 ### Version 0.6.*
 - Options Module
-
-### Version 0.7.*
-- Whole Site Generation
-
-## Premium Add-ons
-- WooCommerce
-- The Events Calendar
-- MailPoet
-- GravityForms
-- BuddyPress
-- Random Demo
