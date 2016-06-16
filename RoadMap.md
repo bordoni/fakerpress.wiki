@@ -8,6 +8,4 @@ Keep in mind that our team doesn't have a Estimated time to deliver any of the r
 ### Version 0.5.*
 - WP-CLI
 - Generate content using Preset Templates
-
-### Version 0.6.*
 - Options Module
